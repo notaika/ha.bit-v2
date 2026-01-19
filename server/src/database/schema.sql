@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS users (
     password VARCHAR(255) NOT NULL,
     coins INT DEFAULT 0 CHECK (coins >= 0), -- coins cannot be less than 0
     reputation INT DEFAULT 0, -- player exp
-    current_level int DEFAULT 1,
+    current_level INT DEFAULT 1,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP on UPDATE CURRENT_TIMESTAMP
 );
